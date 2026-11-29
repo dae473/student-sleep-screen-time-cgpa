@@ -1,25 +1,28 @@
 # Student Sleep, Screen Time and Academic Performance
 
 Final project for **Data Analysis 1** (Lecturer: Dr. HAS Sothea).
-Team: Chantrabot (data cleaning, report editor), Srey Leak (statistical analysis), Monika (modeling).
 
-## Project question
-Does screen time before sleep lower students' cgpa, and does the link work through sleep?
-We also looked at which habits (sleep, screen use, study, background) are linked to cgpa, and how well they predict it.
+## Project overview
+University students often use phones and laptops right before bed, and many also say they sleep badly or feel tired in class. This project asks whether those habits show up in students' grades.
+
+**Main question:** Is more screen time before sleep linked to a lower cgpa once study habits, sleep duration and sleep quality are taken into account?
+
+**Supporting questions**
+1. Do students who report better sleep quality and longer sleep duration achieve higher cgpa?
+2. Is a late bedtime, or a specific chronotype (Early Bird, Intermediate, Night Owl), linked to a lower cgpa?
+3. Does the amount of screen time across the whole day affect academic performance as much as the hour before bed?
+
+**What we did**
+1. **Cleaned the data** (missing values, gender labels, bedtimes after midnight, outliers, two new features).
+2. **Explored it** with plots, correlations and statistical tests, grouped into sleep, screen and habit, and study and background variables.
+3. **Built prediction models** (a baseline plus five regression models) and compared them on a held-out test set.
+
+**Main takeaway:** when students use screens matters more than how much, but the link fades once sleep quality is accounted for. A simple model predicts about as well as a complex one, and sleep quality and study hours carry most of the signal. These are associations in self-reported, observational data, not proof of cause.
 
 ## Dataset
 [Student Sleep, Screen Time and Academic Performance](https://www.kaggle.com/datasets/aamir28/student-sleep-screen-time-and-academic-performance) (Kaggle, aamir28).
 500 students and 25 columns; the target is `cgpa`.
 After cleaning: 493 students and 27 columns (25 original + 2 engineered features).
-
-## Repository contents
-| Folder / file | What it is |
-|---|---|
-| `data/` | Raw CSV and the cleaned `clean_data.csv` |
-| `notebooks/Final_Project.ipynb` | Cleaning, EDA and modeling (Parts A and C) |
-| `notebooks/B_statistics.ipynb` | Correlations, group tests and regression (Part B) |
-| `figures/` | Figures used in the report |
-
 
 ## How to run
 1. Open `notebooks/Final_Project.ipynb` in Google Colab (or Jupyter).
